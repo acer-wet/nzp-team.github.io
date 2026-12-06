@@ -1,0 +1,1289 @@
+Waypoint
+{
+origin = '-354 -388 174'
+id = 0
+special = 
+target = 93
+target2 = 12
+target3 = 1
+target4 = 9
+target5 = 8
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-235 -361 175'
+id = 1
+special = 
+target = 0
+target2 = 12
+target3 = 93
+target4 = 2
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-31 -363 175'
+id = 2
+special = 
+target = 1
+target2 = 3
+target3 = 4
+target4 = 88
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '85 -400 174'
+id = 3
+special = 
+target = 2
+target2 = 4
+target3 = 5
+target4 = 88
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '68 -513 174'
+id = 4
+special = 
+target = 3
+target2 = 2
+target3 = 5
+target4 = 88
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '10 -598 175'
+id = 5
+special = 
+target = 4
+target2 = 3
+target3 = 2
+target4 = 6
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-102 -614 174'
+id = 6
+special = 
+target = 5
+target2 = 7
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-180 -613 175'
+id = 7
+special = 
+target = 89
+target2 = 6
+target3 = 8
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-311 -605 175'
+id = 8
+special = 
+target = 12
+target2 = 0
+target3 = 93
+target4 = 9
+target5 = 7
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-423 -605 174'
+id = 9
+special = 
+target = 93
+target2 = 12
+target3 = 0
+target4 = 1
+target5 = 8
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-549 -491 174'
+id = 91
+special = y2
+target = 92
+target2 = 27
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-713 -1136 172'
+id = 94
+special = y3
+target = 95
+target2 = 21
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-290 -483 175'
+id = 12
+special = 
+target = 0
+target2 = 93
+target3 = 1
+target4 = 8
+target5 = 9
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-868 -746 174'
+id = 39
+special = 
+target = 29
+target2 = 25
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-189 -901 172'
+id = 15
+special = 
+target = 90
+target2 = 81
+target3 = 17
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-308 -898 172'
+id = 17
+special = 
+target = 15
+target2 = 97
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-392 -906 172'
+id = 97
+special = 
+target = 17
+target2 = 87
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-419 -1105 172'
+id = 19
+special = 
+target = 
+target2 = 20
+target3 = 87
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-420 -1288 172'
+id = 20
+special = 
+target = 19
+target2 = 21
+target3 = 86
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-712 -1279 172'
+id = 21
+special = 
+target = 20
+target2 = 94
+target3 = 96
+target4 = 86
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-714 -1007 174'
+id = 95
+special = y3
+target = 94
+target2 = 24
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-705 -932 174'
+id = 24
+special = 
+target = 95
+target2 = 25
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-717 -749 174'
+id = 25
+special = 
+target = 24
+target2 = 39
+target3 = 27
+target4 = 85
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-705 -484 174'
+id = 27
+special = 
+target = 25
+target2 = 91
+target3 = 85
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-410 -493 176'
+id = 92
+special = y2
+target = 93
+target2 = 91
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-951 -745 174'
+id = 29
+special = 
+target = 39
+target2 = 36
+target3 = 30
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1074 -745 226'
+id = 30
+special = 
+target = 29
+target2 = 31
+target3 = 40
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1281 -744 288'
+id = 31
+special = 
+target = 32
+target2 = 30
+target3 = 40
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1283 -917 288'
+id = 32
+special = 
+target = 31
+target2 = 33
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1117 -928 350'
+id = 33
+special = 
+target = 32
+target2 = 34
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-927 -923 411'
+id = 34
+special = 
+target = 33
+target2 = 35
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-929 -734 411'
+id = 35
+special = 
+target = 34
+target2 = 41
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-952 -889 174'
+id = 36
+special = 
+target = 29
+target2 = 37
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1099 -896 174'
+id = 37
+special = 
+target = 36
+target2 = 
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1173 -743 288'
+id = 40
+special = 
+target = 31
+target2 = 30
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1079 -732 463'
+id = 41
+special = 
+target = 35
+target2 = 42
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1256 -740 527'
+id = 42
+special = 
+target = 41
+target2 = 43
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1267 -921 527'
+id = 43
+special = 
+target = 42
+target2 = 44
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1144 -921 562'
+id = 44
+special = 
+target = 43
+target2 = 45
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-1012 -915 650'
+id = 45
+special = 
+target = 44
+target2 = 83
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-930 -952 650'
+id = 83
+special = 
+target = 45
+target2 = 47
+target3 = 84
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-910 -836 650'
+id = 47
+special = 
+target = 83
+target2 = 48
+target3 = 84
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-841 -835 650'
+id = 48
+special = 
+target = 47
+target2 = 49
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-690 -835 650'
+id = 49
+special = 
+target = 48
+target2 = 50
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-434 -836 650'
+id = 50
+special = 
+target = 49
+target2 = 51
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-276 -839 650'
+id = 51
+special = 
+target = 50
+target2 = 52
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-273 -916 650'
+id = 52
+special = 
+target = 51
+target2 = 53
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-122 -916 650'
+id = 53
+special = 
+target = 52
+target2 = 54
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '4 -912 731'
+id = 54
+special = 
+target = 53
+target2 = 55
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '144 -911 767'
+id = 55
+special = 
+target = 54
+target2 = 56
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '251 -911 767'
+id = 56
+special = 
+target = 55
+target2 = 57
+target3 = 62
+target4 = 61
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '263 -693 767'
+id = 57
+special = 
+target = 56
+target2 = 58
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '535 -692 767'
+id = 58
+special = 
+target = 59
+target2 = 61
+target3 = 57
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '825 -707 767'
+id = 59
+special = 
+target = 60
+target2 = 58
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '824 -925 767'
+id = 60
+special = 
+target = 61
+target2 = 59
+target3 = 65
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '534 -921 767'
+id = 61
+special = 
+target = 64
+target2 = 58
+target3 = 60
+target4 = 56
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '248 -1135 767'
+id = 62
+special = 
+target = 56
+target2 = 63
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '470 -1133 767'
+id = 63
+special = 
+target = 62
+target2 = 64
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '530 -1051 767'
+id = 64
+special = 
+target = 63
+target2 = 61
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1042 -924 767'
+id = 65
+special = 
+target = 60
+target2 = 66
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1257 -925 767'
+id = 66
+special = 
+target = 65
+target2 = 67
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1252 -1120 767'
+id = 67
+special = 
+target = 66
+target2 = 68
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1249 -1358 767'
+id = 68
+special = 
+target = 67
+target2 = 69
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1246 -1590 767'
+id = 69
+special = 
+target = 68
+target2 = 70
+target3 = 73
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1413 -1592 767'
+id = 70
+special = 
+target = 72
+target2 = 71
+target3 = 69
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1469 -1486 767'
+id = 71
+special = 
+target = 70
+target2 = 72
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1524 -1625 767'
+id = 72
+special = 
+target = 70
+target2 = 71
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1090 -1596 767'
+id = 73
+special = 
+target = 69
+target2 = 80
+target3 = 74
+target4 = 76
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1091 -1444 767'
+id = 74
+special = 
+target = 73
+target2 = 75
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '909 -1450 767'
+id = 75
+special = 
+target = 74
+target2 = 76
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '902 -1607 767'
+id = 76
+special = 
+target = 73
+target2 = 77
+target3 = 75
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '892 -1753 767'
+id = 77
+special = 
+target = 80
+target2 = 78
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '891 -1895 767'
+id = 78
+special = 
+target = 77
+target2 = 79
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1088 -1890 767'
+id = 79
+special = 
+target = 80
+target2 = 78
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '1091 -1755 767'
+id = 80
+special = 
+target = 
+target2 = 
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-189 -1008 147'
+id = 81
+special = 
+target = 82
+target2 = 15
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-191 -1182 59'
+id = 82
+special = 
+target = 81
+target2 = 
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-965 -755 650'
+id = 84
+special = 
+target = 47
+target2 = 83
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-698 -633 174'
+id = 85
+special = 
+target = 27
+target2 = 25
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-558 -1287 172'
+id = 86
+special = 
+target = 21
+target2 = 20
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-413 -1003 172'
+id = 87
+special = 
+target = 97
+target2 = 19
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '30 -428 175'
+id = 88
+special = 
+target = 2
+target2 = 3
+target3 = 4
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-178 -634 174'
+id = 89
+special = y1
+target = 90
+target2 = 7
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-179 -706 172'
+id = 90
+special = y1
+target = 89
+target2 = 15
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-378 -491 176'
+id = 93
+special = 
+target = 92
+target2 = 12
+target3 = 0
+target4 = 1
+target5 = 8
+target6 = 9
+target7 = 
+target8 = 
+}
+
+Waypoint
+{
+origin = '-716 -1199 172'
+id = 96
+special = 
+target = 21
+target2 = 94
+target3 = 
+target4 = 
+target5 = 
+target6 = 
+target7 = 
+target8 = 
+}
